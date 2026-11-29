@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="Website Templates - Developed by Syed Muhammad Tayyab">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1026"/><stop offset=".6" stop-color="#1E1B4B"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
+    <radialGradient id="moon" cx=".4" cy=".4"><stop offset="0" stop-color="#FDF4FF"/><stop offset="1" stop-color="#C4B5FD"/></radialGradient>
+    <linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="#34D399" stop-opacity="0"/><stop offset=".5" stop-color="#34D399" stop-opacity=".55"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity=".4"/></filter>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#g)"/>
+  <path d="M0 120 C 150 60, 300 170, 600 90 L600 140 C 320 210, 160 110, 0 170Z" fill="url(#aur)"><animate attributeName="opacity" values=".6;1;.6" dur="5s" repeatCount="indefinite"/></path>
+  <circle cx="500" cy="95" r="30" fill="url(#moon)" filter="url(#sh)"/>
+  <rect x="0" y="0" width="600" height="38" rx="20" fill="#000" opacity=".3"/>
+  <text x="300" y="25" text-anchor="middle" font-family="Segoe UI,Verdana,sans-serif" font-size="13" font-weight="700" fill="#fff" letter-spacing="1.5">🧩 WEBSITE TEMPLATES · DEVELOPED BY SYED MUHAMMAD TAYYAB</text>
+  <!-- two mini template thumbnails -->
+  <g transform="translate(36 66)" filter="url(#sh)" font-family="Segoe UI,Verdana,sans-serif">
+    <rect width="200" height="120" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-opacity=".7"/>
+    <text x="100" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#EDE9FE">🌙 Nocturne</text>
+    <text x="100" y="72" text-anchor="middle" font-size="11" fill="#C4B5FD">Aurora · 3D product site</text>
+    <rect x="62" y="86" width="76" height="18" rx="9" fill="#8B5CF6"/>
+  </g>
+  <g transform="translate(256 90)" filter="url(#sh)" font-family="Segoe UI,Verdana,sans-serif">
+    <rect width="200" height="120" rx="10" fill="#F8FAFC"/>
+    <rect width="46" height="120" rx="10" fill="#0EA5E9"/><rect x="36" width="10" height="120" fill="#0EA5E9"/>
+    <rect x="58" y="14" width="80" height="10" rx="5" fill="#94A3B8"/>
+    <rect x="58" y="34" width="60" height="34" rx="6" fill="#E0F2FE"/><rect x="126" y="34" width="60" height="34" rx="6" fill="#FCE7F3"/>
+    <rect x="58" y="76" width="128" height="30" rx="6" fill="#E2E8F0"/>
+    <text x="23" y="68" text-anchor="middle" font-size="18">🏫</text>
+  </g>
+  <text x="36" y="262" font-family="Segoe UI,Verdana,sans-serif" font-size="34" font-weight="900" fill="#fff">Website Templates</text>
+  <text x="36" y="288" font-family="Segoe UI,Verdana,sans-serif" font-size="15" fill="#E0F2FE">Nocturne Aurora product site · Class Management System</text>
+  <g font-family="Segoe UI,Verdana,sans-serif" font-size="13" font-weight="700" fill="#fff">
+    <rect x="36" y="304" width="110" height="30" rx="15" fill="#fff" opacity=".16"/><text x="91" y="324" text-anchor="middle">React</text>
+    <rect x="156" y="304" width="130" height="30" rx="15" fill="#fff" opacity=".16"/><text x="221" y="324" text-anchor="middle">Three.js / R3F</text>
+    <rect x="296" y="304" width="130" height="30" rx="15" fill="#fff" opacity=".16"/><text x="361" y="324" text-anchor="middle">Framer Motion</text>
+    <rect x="436" y="304" width="110" height="30" rx="15" fill="#fff" opacity=".16"/><text x="491" y="324" text-anchor="middle">Tailwind</text>
+  </g>
+</svg>
