@@ -23,10 +23,10 @@
 <img src="https://img.shields.io/badge/Swiper-Carousels-6332F6?style=for-the-badge&logo=swiper&logoColor=white"/>
 
 <!-- Badges row 2: meta -->
-<img src="https://img.shields.io/badge/Projects-19-0EA5E9?style=flat-square"/>
-<img src="https://img.shields.io/badge/Live%20Demos-9-22C55E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Food%20%26%20Shop-3-F97316?style=flat-square"/>
-<img src="https://img.shields.io/badge/Brand%20Pages-2-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Projects-22-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Live%20Demos-20-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Food%20%26%20Shop-4-F97316?style=flat-square"/>
+<img src="https://img.shields.io/badge/Brand%20%26%20Product-4-6366F1?style=flat-square"/>
 <img src="https://img.shields.io/badge/Travel%20%26%20Nature-3-14B8A6?style=flat-square"/>
 <img src="https://img.shields.io/badge/Car%20%26%20Business-6-EC4899?style=flat-square"/>
 <img src="https://img.shields.io/badge/School%20Tools-2-10B981?style=flat-square"/>
@@ -41,6 +41,7 @@
 <b>
 <a href="#-overview">Overview</a> •
 <a href="#-projects">Projects</a> •
+<a href="#-live-previews">Live Previews</a> •
 <a href="#-gallery">Gallery</a> •
 <a href="#-tech-stack">Tech Stack</a> •
 <a href="#️-architecture">Architecture</a> •
@@ -57,6 +58,7 @@
 
 - [🎨 Overview](#-overview)
 - [📦 Projects](#-projects)
+  - [🌐 Live Previews](#-live-previews)
   - [🍔 Food & Shop Websites](#-food--shop-websites)
   - [💼 Brand & Product Pages](#-brand--product-pages)
   - [🌍 Travel & Nature](#-travel--nature)
@@ -84,7 +86,7 @@
 
 **Web Development** is the index of my **frontend work**: animated food, shop, brand and travel websites, responsive car and business sites, **browser-only school tools** that generate fee vouchers and challans, and **templates** you can drop into your own projects.
 
-No backend needed: everything here runs in the browser, and **9 projects have a live demo** you can open right now. Every project lives in its own repository. This one ties them together, shows what each one looks like, and links you straight to the code.
+No backend needed: everything here runs in the browser, and **20 of the 22 projects have a live demo** you can open right now. Every project lives in its own repository. This one ties them together, shows what each one looks like, and links you straight to the code.
 
 > 🎓 Built alongside my BSCS (Information Security) studies at FUUAST Islamabad, starting from plain HTML and CSS and moving up to Tailwind, GSAP, Three.js and React.
 
@@ -92,13 +94,54 @@ No backend needed: everything here runs in the browser, and **9 projects have a 
 
 ## 📦 Projects
 
+### 🌐 Live Previews
+
+**20 of the 22 projects are live.** Click a preview picture or its button to open the running site.
+
+| # | Preview | Project | Type | What it does | Stack | Live |
+|:-:|:-:|---|---|---|---|:-:|
+| 1 | <a href="https://syed-muhammad-tayyab.github.io/Luma-Glassmorphism-Website/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website/main/docs/screenshots/01-violet-ridges.jpg" width="150" alt="Luma. Glassmorphism preview"/></a> | [**Luma. Glassmorphism**](https://github.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website) | 💼 Product | Frosted-glass workspace page with a scene picker | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/Luma-Glassmorphism-Website/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Luma. Glassmorphism live"/></a> |
+| 2 | <a href="https://syed-muhammad-tayyab.github.io/Haft-Seven-Course-Restaurant/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant/main/docs/screenshots/06-course-lamb.jpg" width="150" alt="Haft Restaurant preview"/></a> | [**Haft Restaurant**](https://github.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant) | 🍔 Food | Seven courses over a stirrable WebGL broth | HTML, CSS, JS, WebGL2 | <a href="https://syed-muhammad-tayyab.github.io/Haft-Seven-Course-Restaurant/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Haft Restaurant live"/></a> |
+| 3 | <a href="https://syed-muhammad-tayyab.github.io/QuietLoud-Live-Music-Venue/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue/main/docs/screenshots/01-hero.jpg" width="150" alt="QuietLoud Music Venue preview"/></a> | [**QuietLoud Music Venue**](https://github.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue) | 🎵 Venue | Live-music room with a playable piano and seat map | HTML, CSS, JS, Web Audio | <a href="https://syed-muhammad-tayyab.github.io/QuietLoud-Live-Music-Venue/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open QuietLoud Music Venue live"/></a> |
+| 4 | <a href="https://syed-muhammad-tayyab.github.io/Vantor-Website-Platform/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform/main/docs/screenshots/01-hero.jpg" width="150" alt="Vantor Website Platform preview"/></a> | [**Vantor Website Platform**](https://github.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform) | 💼 Product | Website-builder concept with a mock editor | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/Vantor-Website-Platform/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Vantor Website Platform live"/></a> |
+| 5 | <a href="https://syed-muhammad-tayyab.github.io/Peak-Expeditions/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Peak-Expeditions/main/docs/screenshots/01-hero.jpg" width="150" alt="Peak. Expeditions preview"/></a> | [**Peak. Expeditions**](https://github.com/Syed-Muhammad-Tayyab/Peak-Expeditions) | 🌍 Travel | Parallax mountain expedition site | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/Peak-Expeditions/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Peak. Expeditions live"/></a> |
+| 6 | <a href="https://syed-muhammad-tayyab.github.io/HOURE-Watch-Shop/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop/main/docs/screenshots/02-hero.jpg" width="150" alt="HOURE Watch Shop preview"/></a> | [**HOURE Watch Shop**](https://github.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop) | 🛍️ Shop | Luxury watch archive, filters and bag | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/HOURE-Watch-Shop/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open HOURE Watch Shop live"/></a> |
+| 7 | <a href="https://syed-muhammad-tayyab.github.io/CRAVE-Street-Food-Website/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website/main/docs/screenshots/05-hero-burger.jpg" width="150" alt="CRAVE. Street Food preview"/></a> | [**CRAVE. Street Food**](https://github.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website) | 🍔 Food | Animated storefront with menu and cart | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/CRAVE-Street-Food-Website/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open CRAVE. Street Food live"/></a> |
+| 8 | <a href="https://syed-muhammad-tayyab.github.io/14-Street-Pizza/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/14-Street-Pizza/main/docs/screenshots/01-hero.jpg" width="150" alt="14 Street Pizza preview"/></a> | [**14 Street Pizza**](https://github.com/Syed-Muhammad-Tayyab/14-Street-Pizza) | 🍔 Food | Pizza landing page with an order builder | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/14-Street-Pizza/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open 14 Street Pizza live"/></a> |
+| 9 | <a href="https://syed-muhammad-tayyab.github.io/Portfolio-Template/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Portfolio-Template/main/docs/screenshots/01-hero.png" width="150" alt="Portfolio Template preview"/></a> | [**Portfolio Template**](https://github.com/Syed-Muhammad-Tayyab/Portfolio-Template) | 🧩 Template | Art-director style portfolio | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/Portfolio-Template/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Portfolio Template live"/></a> |
+| 10 | <a href="https://syed-muhammad-tayyab.github.io/wanderframe-v2/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/wanderframe-v2/main/docs/assets/screenshots/home-hero.jpg" width="150" alt="Wanderframe preview"/></a> | [**Wanderframe**](https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2) | 🌍 Travel | Cinematic multi-page travel site | React, Vite, Tailwind v4, GSAP | <a href="https://syed-muhammad-tayyab.github.io/wanderframe-v2/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Wanderframe live"/></a> |
+| 11 | <a href="https://syed-muhammad-tayyab.github.io/earth-wonders-atlas-repo/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo/main/docs/screenshots/01-hero.jpg" width="150" alt="Earth Wonders Atlas preview"/></a> | [**Earth Wonders Atlas**](https://github.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo) | 🌍 Nature | 142-photo scrolling journey | HTML, CSS, JS, GSAP, Three.js | <a href="https://syed-muhammad-tayyab.github.io/earth-wonders-atlas-repo/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Earth Wonders Atlas live"/></a> |
+| 12 | <a href="https://syed-muhammad-tayyab.github.io/brand-tectix-ecommerce/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce/main/docs/assets/screenshot-hero.png" width="150" alt="Brand Tectix E-Commerce preview"/></a> | [**Brand Tectix E-Commerce**](https://github.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce) | 💼 Brand | Agency growth page with a 3D particle hero | HTML, CSS, JS, GSAP, Three.js | <a href="https://syed-muhammad-tayyab.github.io/brand-tectix-ecommerce/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Brand Tectix E-Commerce live"/></a> |
+| 13 | <a href="https://syed-muhammad-tayyab.github.io/Allied-School-Challan-Generator/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator/main/docs/students-tab.png" width="150" alt="Allied School Challan Generator preview"/></a> | [**Allied School Challan Generator**](https://github.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator) | 🏫 School tool | CSV / Excel → print-ready challans | HTML, CSS, JS, SheetJS | <a href="https://syed-muhammad-tayyab.github.io/Allied-School-Challan-Generator/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Allied School Challan Generator live"/></a> |
+| 14 | <a href="https://syed-muhammad-tayyab.github.io/SuperCarWebsite/"><img src="docs/screenshots/supercar.jpg" width="150" alt="SuperCarWebsite preview"/></a> | [**SuperCarWebsite**](https://github.com/Syed-Muhammad-Tayyab/SuperCarWebsite) | 🚗 Car site | Ferrari 458 hero, video gallery, carousel | HTML, CSS, JS, Swiper | <a href="https://syed-muhammad-tayyab.github.io/SuperCarWebsite/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open SuperCarWebsite live"/></a> |
+| 15 | <a href="https://syed-muhammad-tayyab.github.io/FeeForge/"><img src="docs/screenshots/feeforge.jpg" width="150" alt="FeeForge preview"/></a> | [**FeeForge**](https://github.com/Syed-Muhammad-Tayyab/FeeForge) | 🏫 School tool | Student list → numbered fee vouchers | HTML, Bootstrap, JS, jsPDF | <a href="https://syed-muhammad-tayyab.github.io/FeeForge/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open FeeForge live"/></a> |
+| 16 | <a href="https://syed-muhammad-tayyab.github.io/axom-car-dealership/"><img src="docs/screenshots/axom.jpg" width="150" alt="Axom Car Dealership preview"/></a> | [**Axom Car Dealership**](https://github.com/Syed-Muhammad-Tayyab/axom-car-dealership) | 🚗 Car site | Dealership with categories and financing | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/axom-car-dealership/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Axom Car Dealership live"/></a> |
+| 17 | <a href="https://syed-muhammad-tayyab.github.io/Drive-Nova/"><img src="docs/screenshots/drivenova.jpg" width="150" alt="Drive-Nova preview"/></a> | [**Drive-Nova**](https://github.com/Syed-Muhammad-Tayyab/Drive-Nova) | 🚗 Car site | Dark car showcase landing page | HTML, Tailwind v4 | <a href="https://syed-muhammad-tayyab.github.io/Drive-Nova/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Drive-Nova live"/></a> |
+| 18 | <a href="https://syed-muhammad-tayyab.github.io/Show-Room-Temp/"><img src="docs/screenshots/showroom.jpg" width="150" alt="Cars. Showroom preview"/></a> | [**Cars. Showroom**](https://github.com/Syed-Muhammad-Tayyab/Show-Room-Temp) | 🚗 Car site | Animated rhombus-hero landing page | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/Show-Room-Temp/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Cars. Showroom live"/></a> |
+| 19 | <a href="https://syed-muhammad-tayyab.github.io/autofix-repo/"><img src="docs/screenshots/autofix.jpg" width="150" alt="Autofix preview"/></a> | [**Autofix**](https://github.com/Syed-Muhammad-Tayyab/autofix-repo) | 🔧 Business | Car service and repair business site | HTML, CSS, JS | <a href="https://syed-muhammad-tayyab.github.io/autofix-repo/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Autofix live"/></a> |
+| 20 | <a href="https://syed-muhammad-tayyab.github.io/Car-Show-Room/"><img src="docs/screenshots/elecar.jpg" width="150" alt="Elecar preview"/></a> | [**Elecar**](https://github.com/Syed-Muhammad-Tayyab/Car-Show-Room) | 🚗 Car site | Mobile-first electric car showcase | HTML, CSS, JS, Swiper | <a href="https://syed-muhammad-tayyab.github.io/Car-Show-Room/"><img src="https://img.shields.io/badge/🟢-Open%20live-22C55E?style=flat-square" alt="Open Elecar live"/></a> |
+| 21 | <a href="https://github.com/Syed-Muhammad-Tayyab/Website-Templates"><img src="docs/assets/website-templates-card.svg" width="150" alt="Website Templates preview"/></a> | [**Website Templates**](https://github.com/Syed-Muhammad-Tayyab/Website-Templates) | 🧩 Templates | Product site and school dashboard templates | React, Tailwind, Bootstrap | <a href="https://github.com/Syed-Muhammad-Tayyab/Website-Templates"><img src="https://img.shields.io/badge/💻-View%20code-64748B?style=flat-square" alt="View Website Templates code"/></a> |
+| 22 | <a href="https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates"><img src="docs/screenshots/login-templates.jpg" width="150" alt="Login Page Templates preview"/></a> | [**Login Page Templates**](https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates) | 🧩 Templates | 20 login page designs | HTML, CSS | <a href="https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates"><img src="https://img.shields.io/badge/💻-View%20code-64748B?style=flat-square" alt="View Login Page Templates code"/></a> |
+
 ### 🍔 Food & Shop Websites
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website/main/docs/screenshots/05-hero-burger.jpg" width="100%" alt="CRAVE. Street Food"/>
+<a href="https://syed-muhammad-tayyab.github.io/Haft-Seven-Course-Restaurant/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant/main/docs/screenshots/06-course-lamb.jpg" width="100%" alt="Haft Restaurant"/></a>
+
+### 🍲 [Haft Restaurant](https://github.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant)
+Concept **seven-course restaurant** over a live bowl of broth you can stir with the cursor. Each course recolours the page, and the menu adapts to your diet.
+
+<img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-WebGL2-990000?logo=webgl&logoColor=white"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/Haft-Seven-Course-Restaurant/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Haft Restaurant live demo"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://syed-muhammad-tayyab.github.io/CRAVE-Street-Food-Website/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website/main/docs/screenshots/05-hero-burger.jpg" width="100%" alt="CRAVE. Street Food"/></a>
 
 ### 🍔 [CRAVE. Street Food](https://github.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website)
 Animated **street-food storefront**: five colour-changing hero slides, a menu with a working cart and combo deals.
@@ -108,9 +151,11 @@ Animated **street-food storefront**: five colour-changing hero slides, a menu wi
 <a href="https://syed-muhammad-tayyab.github.io/CRAVE-Street-Food-Website/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="CRAVE. Street Food live demo"/></a>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/14-Street-Pizza/main/docs/screenshots/01-hero.jpg" width="100%" alt="14 Street Pizza"/>
+<a href="https://syed-muhammad-tayyab.github.io/14-Street-Pizza/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/14-Street-Pizza/main/docs/screenshots/01-hero.jpg" width="100%" alt="14 Street Pizza"/></a>
 
 ### 🍕 [14 Street Pizza](https://github.com/Syed-Muhammad-Tayyab/14-Street-Pizza)
 Bright pizza landing page with a full **order builder**: size, crust, toppings and a total that updates live.
@@ -120,9 +165,9 @@ Bright pizza landing page with a full **order builder**: size, crust, toppings a
 <a href="https://syed-muhammad-tayyab.github.io/14-Street-Pizza/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="14 Street Pizza live demo"/></a>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop/main/docs/screenshots/02-hero.jpg" width="100%" alt="HOURE Watch Shop"/>
+<a href="https://syed-muhammad-tayyab.github.io/HOURE-Watch-Shop/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop/main/docs/screenshots/02-hero.jpg" width="100%" alt="HOURE Watch Shop"/></a>
 
 ### ⌚ [HOURE Watch Shop](https://github.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop)
 Concept **luxury watch shop**: ten watches with hover previews, filters, a product drawer and a shopping bag.
@@ -141,7 +186,33 @@ Concept **luxury watch shop**: ten watches with hover previews, filters, a produ
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform/main/docs/screenshots/01-hero.jpg" width="100%" alt="Vantor Website Platform"/>
+<a href="https://syed-muhammad-tayyab.github.io/Luma-Glassmorphism-Website/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website/main/docs/screenshots/01-violet-ridges.jpg" width="100%" alt="Luma. Glassmorphism"/></a>
+
+### 🔮 [Luma. Glassmorphism](https://github.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website)
+Concept **workspace app page** in frosted glass: a lens picker swaps eight landscapes, and the focus timer really works.
+
+<img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/Luma-Glassmorphism-Website/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Luma. Glassmorphism live demo"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://syed-muhammad-tayyab.github.io/QuietLoud-Live-Music-Venue/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue/main/docs/screenshots/01-hero.jpg" width="100%" alt="QuietLoud Music Venue"/></a>
+
+### 🎹 [QuietLoud Music Venue](https://github.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue)
+Concept **forty-seat live-music room** styled like a viewfinder, with an autofocus hero, a playable piano and a seat map.
+
+<img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-Web%20Audio-FF4B2B"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/QuietLoud-Live-Music-Venue/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="QuietLoud Music Venue live demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://syed-muhammad-tayyab.github.io/Vantor-Website-Platform/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform/main/docs/screenshots/01-hero.jpg" width="100%" alt="Vantor Website Platform"/></a>
 
 ### 🧱 [Vantor Website Platform](https://github.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform)
 Concept site for a **website builder**: an audience-switching hero, a mock visual editor with four modes, a template slider and a pricing toggle.
@@ -153,12 +224,14 @@ Concept site for a **website builder**: an audience-switching hero, a mock visua
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce/main/docs/assets/screenshot-hero.png" width="100%" alt="Brand Tectix E-Commerce"/>
+<a href="https://syed-muhammad-tayyab.github.io/brand-tectix-ecommerce/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce/main/docs/assets/screenshot-hero.png" width="100%" alt="Brand Tectix E-Commerce"/></a>
 
 ### 📈 [Brand Tectix E-Commerce](https://github.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce)
 **Agency growth page** with a Three.js particle hero, animated counters, magnetic buttons and a validated contact form.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-GSAP-0AE448?logo=greensock&logoColor=black"/> <img src="https://img.shields.io/badge/-Three.js-000000?logo=threedotjs&logoColor=white"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/brand-tectix-ecommerce/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Brand Tectix E-Commerce live demo"/></a>
 
 </td>
 </tr>
@@ -170,7 +243,7 @@ Concept site for a **website builder**: an audience-switching hero, a mock visua
 <tr>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Peak-Expeditions/main/docs/screenshots/01-hero.jpg" width="100%" alt="Peak. Expeditions"/>
+<a href="https://syed-muhammad-tayyab.github.io/Peak-Expeditions/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Peak-Expeditions/main/docs/screenshots/01-hero.jpg" width="100%" alt="Peak. Expeditions"/></a>
 
 ### 🏔️ [Peak. Expeditions](https://github.com/Syed-Muhammad-Tayyab/Peak-Expeditions)
 Concept expedition company with a **seven-layer parallax hero**, six trips and a scroll-driven climb to K2.
@@ -182,22 +255,26 @@ Concept expedition company with a **seven-layer parallax hero**, six trips and a
 </td>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo/main/docs/screenshots/01-hero.jpg" width="100%" alt="Earth Wonders Atlas"/>
+<a href="https://syed-muhammad-tayyab.github.io/earth-wonders-atlas-repo/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo/main/docs/screenshots/01-hero.jpg" width="100%" alt="Earth Wonders Atlas"/></a>
 
 ### 🌍 [Earth Wonders Atlas](https://github.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo)
 Scrolling journey across the planet in **ten chapters and 142 photos**, from Pakistan's valleys to the ocean floor.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-GSAP-0AE448?logo=greensock&logoColor=black"/> <img src="https://img.shields.io/badge/-Three.js-000000?logo=threedotjs&logoColor=white"/>
 
+<a href="https://syed-muhammad-tayyab.github.io/earth-wonders-atlas-repo/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Earth Wonders Atlas live demo"/></a>
+
 </td>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/wanderframe-v2/main/docs/assets/screenshots/home-hero.jpg" width="100%" alt="Wanderframe"/>
+<a href="https://syed-muhammad-tayyab.github.io/wanderframe-v2/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/wanderframe-v2/main/docs/assets/screenshots/home-hero.jpg" width="100%" alt="Wanderframe"/></a>
 
 ### 📷 [Wanderframe](https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2)
 Cinematic **multi-page travel site** with search, filters, a 3D photo ring, maps and live weather.
 
 <img src="https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/-Tailwind%20v4-06B6D4?logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/-GSAP-0AE448?logo=greensock&logoColor=black"/> <img src="https://img.shields.io/badge/-Three.js-000000?logo=threedotjs&logoColor=white"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/wanderframe-v2/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Wanderframe live demo"/></a>
 
 </td>
 </tr>
@@ -209,7 +286,7 @@ Cinematic **multi-page travel site** with search, filters, a 3D photo ring, maps
 <tr>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/supercar.jpg" width="100%" alt="SuperCarWebsite"/>
+<a href="https://syed-muhammad-tayyab.github.io/SuperCarWebsite/"><img src="docs/screenshots/supercar.jpg" width="100%" alt="SuperCarWebsite"/></a>
 
 ### 🏎️ [SuperCarWebsite](https://github.com/Syed-Muhammad-Tayyab/SuperCarWebsite)
 Car showcase with a **Ferrari 458 hero**, a background-video gallery, a **Swiper** carousel and product cards.
@@ -221,41 +298,47 @@ Car showcase with a **Ferrari 458 hero**, a background-video gallery, a **Swiper
 </td>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/axom.jpg" width="100%" alt="Axom Car Dealership"/>
+<a href="https://syed-muhammad-tayyab.github.io/axom-car-dealership/"><img src="docs/screenshots/axom.jpg" width="100%" alt="Axom Car Dealership"/></a>
 
 ### 🚙 [Axom Car Dealership](https://github.com/Syed-Muhammad-Tayyab/axom-car-dealership)
 Responsive **dealership site** with car categories, featured vehicles, financing, a newsletter and a dark-mode toggle.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
 
+<a href="https://syed-muhammad-tayyab.github.io/axom-car-dealership/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Axom Car Dealership live demo"/></a>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/drivenova.jpg" width="100%" alt="Drive-Nova"/>
+<a href="https://syed-muhammad-tayyab.github.io/Drive-Nova/"><img src="docs/screenshots/drivenova.jpg" width="100%" alt="Drive-Nova"/></a>
 
 ### 🌑 [Drive-Nova](https://github.com/Syed-Muhammad-Tayyab/Drive-Nova)
 **Dark-themed** car showcase landing page built entirely with **Tailwind CSS v4**.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-Tailwind%20v4-06B6D4?logo=tailwindcss&logoColor=white"/>
 
+<a href="https://syed-muhammad-tayyab.github.io/Drive-Nova/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Drive-Nova live demo"/></a>
+
 </td>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/showroom.jpg" width="100%" alt="Cars. Showroom"/>
+<a href="https://syed-muhammad-tayyab.github.io/Show-Room-Temp/"><img src="docs/screenshots/showroom.jpg" width="100%" alt="Cars. Showroom"/></a>
 
 ### 🔷 [Cars. Showroom](https://github.com/Syed-Muhammad-Tayyab/Show-Room-Temp)
 Animated car-dealing landing page with a **rhombus hero** and staggered animations.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
 
+<a href="https://syed-muhammad-tayyab.github.io/Show-Room-Temp/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Cars. Showroom live demo"/></a>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/elecar.jpg" width="100%" alt="Elecar"/>
+<a href="https://syed-muhammad-tayyab.github.io/Car-Show-Room/"><img src="docs/screenshots/elecar.jpg" width="100%" alt="Elecar"/></a>
 
 ### ⚡ [Elecar](https://github.com/Syed-Muhammad-Tayyab/Car-Show-Room)
 **Mobile-first electric car** showcase with live-style stats and Swiper sliders.
@@ -267,12 +350,14 @@ Animated car-dealing landing page with a **rhombus hero** and staggered animatio
 </td>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/autofix.jpg" width="100%" alt="Autofix"/>
+<a href="https://syed-muhammad-tayyab.github.io/autofix-repo/"><img src="docs/screenshots/autofix.jpg" width="100%" alt="Autofix"/></a>
 
 ### 🔧 [Autofix](https://github.com/Syed-Muhammad-Tayyab/autofix-repo)
 Responsive site for a **car service and auto repair** business: services, about, projects and quote call-to-action.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/autofix-repo/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Autofix live demo"/></a>
 
 </td>
 </tr>
@@ -284,7 +369,7 @@ Responsive site for a **car service and auto repair** business: services, about,
 <tr>
 <td width="50%" valign="top">
 
-<img src="docs/screenshots/feeforge.jpg" width="100%" alt="FeeForge"/>
+<a href="https://syed-muhammad-tayyab.github.io/FeeForge/"><img src="docs/screenshots/feeforge.jpg" width="100%" alt="FeeForge"/></a>
 
 ### 🧾 [FeeForge](https://github.com/Syed-Muhammad-Tayyab/FeeForge)
 School **fee voucher generator**: paste a student list, get **numbered vouchers** in one click, exported to PDF.
@@ -296,12 +381,14 @@ School **fee voucher generator**: paste a student list, get **numbered vouchers*
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator/main/docs/students-tab.png" width="100%" alt="Allied School Challan Generator"/>
+<a href="https://syed-muhammad-tayyab.github.io/Allied-School-Challan-Generator/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator/main/docs/students-tab.png" width="100%" alt="Allied School Challan Generator"/></a>
 
 ### 🏫 [Allied School Challan Generator](https://github.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator)
 Turns a class list (**CSV / Excel**) into **print-ready fee challans** for Allied School, with parent and school copies.
 
 <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/-SheetJS-217346"/>
+
+<a href="https://syed-muhammad-tayyab.github.io/Allied-School-Challan-Generator/"><img src="https://img.shields.io/badge/🌐-Live%20demo-EC4899?style=for-the-badge" alt="Allied School Challan Generator live demo"/></a>
 
 </td>
 </tr>
@@ -313,7 +400,7 @@ Turns a class list (**CSV / Excel**) into **print-ready fee challans** for Allie
 <tr>
 <td width="33%" valign="top">
 
-<img src="docs/assets/website-templates-card.svg" width="100%" alt="Website Templates"/>
+<a href="https://github.com/Syed-Muhammad-Tayyab/Website-Templates"><img src="docs/assets/website-templates-card.svg" width="100%" alt="Website Templates"/></a>
 
 ### 🌐 [Website Templates](https://github.com/Syed-Muhammad-Tayyab/Website-Templates)
 Collection of responsive website templates, including **Nocturne Aurora** (a cinematic 3D product site) and a **Class Management System**.
@@ -323,7 +410,7 @@ Collection of responsive website templates, including **Nocturne Aurora** (a cin
 </td>
 <td width="33%" valign="top">
 
-<img src="docs/screenshots/login-templates.jpg" width="100%" alt="Login Page Templates"/>
+<a href="https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates"><img src="docs/screenshots/login-templates.jpg" width="100%" alt="Login Page Templates"/></a>
 
 ### 🔐 [Login Page Templates](https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates)
 **20 ready-to-use login pages**, from cyberpunk neon and glassmorphism to neumorphism, split-screen and illustrated styles. Each one is a single HTML file.
@@ -333,7 +420,7 @@ Collection of responsive website templates, including **Nocturne Aurora** (a cin
 </td>
 <td width="33%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Portfolio-Template/main/docs/screenshots/01-hero.png" width="100%" alt="Portfolio Template"/>
+<a href="https://syed-muhammad-tayyab.github.io/Portfolio-Template/"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Portfolio-Template/main/docs/screenshots/01-hero.png" width="100%" alt="Portfolio Template"/></a>
 
 ### 🖤 [Portfolio Template](https://github.com/Syed-Muhammad-Tayyab/Portfolio-Template)
 Dark **art-director style portfolio** with selected work, a project archive and a big contact footer. Edit one data file to make it yours.
@@ -346,30 +433,6 @@ Dark **art-director style portfolio** with selected work, a project archive and 
 </tr>
 </table>
 
-### 📋 At a glance
-
-| # | Project | Type | What it does | Stack | Live |
-|:-:|---|---|---|---|:-:|
-| 1 | [**CRAVE. Street Food**](https://github.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website) | 🍔 Food | Animated storefront with menu and cart | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/CRAVE-Street-Food-Website/) |
-| 2 | [**14 Street Pizza**](https://github.com/Syed-Muhammad-Tayyab/14-Street-Pizza) | 🍔 Food | Pizza landing page with order builder | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/14-Street-Pizza/) |
-| 3 | [**HOURE Watch Shop**](https://github.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop) | 🛍️ Shop | Luxury watch archive, filters and bag | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/HOURE-Watch-Shop/) |
-| 4 | [**Vantor Website Platform**](https://github.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform) | 💼 Brand | Website-builder concept with mock editor | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/Vantor-Website-Platform/) |
-| 5 | [**Brand Tectix E-Commerce**](https://github.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce) | 💼 Brand | Agency growth page with 3D particle hero | HTML, CSS, JS, GSAP, Three.js | — |
-| 6 | [**Peak. Expeditions**](https://github.com/Syed-Muhammad-Tayyab/Peak-Expeditions) | 🌍 Travel | Parallax mountain expedition site | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/Peak-Expeditions/) |
-| 7 | [**Earth Wonders Atlas**](https://github.com/Syed-Muhammad-Tayyab/earth-wonders-atlas-repo) | 🌍 Nature | 142-photo scrolling journey | HTML, CSS, JS, GSAP, Three.js | — |
-| 8 | [**Wanderframe**](https://github.com/Syed-Muhammad-Tayyab/wanderframe-v2) | 🌍 Travel | Cinematic multi-page travel site | React, Vite, Tailwind v4, GSAP | — |
-| 9 | [**SuperCarWebsite**](https://github.com/Syed-Muhammad-Tayyab/SuperCarWebsite) | 🚗 Car site | Ferrari 458 hero, video gallery, carousel | HTML, CSS, JS, Swiper | [🌐 Open](https://syed-muhammad-tayyab.github.io/SuperCarWebsite/) |
-| 10 | [**Axom Car Dealership**](https://github.com/Syed-Muhammad-Tayyab/axom-car-dealership) | 🚗 Car site | Dealership with categories and financing | HTML, CSS, JS | — |
-| 11 | [**Drive-Nova**](https://github.com/Syed-Muhammad-Tayyab/Drive-Nova) | 🚗 Car site | Dark car showcase landing page | HTML, Tailwind v4 | — |
-| 12 | [**Cars. Showroom**](https://github.com/Syed-Muhammad-Tayyab/Show-Room-Temp) | 🚗 Car site | Animated rhombus-hero landing page | HTML, CSS, JS | — |
-| 13 | [**Elecar**](https://github.com/Syed-Muhammad-Tayyab/Car-Show-Room) | 🚗 Car site | Mobile-first electric car showcase | HTML, CSS, JS, Swiper | [🌐 Open](https://syed-muhammad-tayyab.github.io/Car-Show-Room/) |
-| 14 | [**Autofix**](https://github.com/Syed-Muhammad-Tayyab/autofix-repo) | 🔧 Business | Car service and repair business site | HTML, CSS, JS | — |
-| 15 | [**FeeForge**](https://github.com/Syed-Muhammad-Tayyab/FeeForge) | 🏫 School tool | Student list → numbered fee vouchers | HTML, Bootstrap, JS, jsPDF | [🌐 Open](https://syed-muhammad-tayyab.github.io/FeeForge/) |
-| 16 | [**Allied School Challan Generator**](https://github.com/Syed-Muhammad-Tayyab/Allied-School-Challan-Generator) | 🏫 School tool | CSV / Excel → print-ready challans | HTML, CSS, JS, SheetJS | — |
-| 17 | [**Website Templates**](https://github.com/Syed-Muhammad-Tayyab/Website-Templates) | 🧩 Templates | Product site and school dashboard templates | React, Tailwind, Bootstrap | — |
-| 18 | [**Login Page Templates**](https://github.com/Syed-Muhammad-Tayyab/Login-Page-Templates) | 🧩 Templates | 20 login page designs | HTML, CSS | — |
-| 19 | [**Portfolio Template**](https://github.com/Syed-Muhammad-Tayyab/Portfolio-Template) | 🧩 Templates | Art-director style portfolio | HTML, CSS, JS | [🌐 Open](https://syed-muhammad-tayyab.github.io/Portfolio-Template/) |
-
 <img src="docs/assets/divider.svg" width="100%"/>
 
 ## ✨ Highlights
@@ -380,6 +443,7 @@ Dark **art-director style portfolio** with selected work, a project archive and 
 
 ### 🍔 Food & Shop
 - 🛒 Working carts and a watch-shop bag
+- 🍲 WebGL broth you can stir (Haft)
 - 🍕 Order builder with a live total
 - 🎠 Colour-changing hero slides
 - 🔎 Filter, sort and hover previews
@@ -387,7 +451,9 @@ Dark **art-director style portfolio** with selected work, a project archive and 
 </td>
 <td width="33%" valign="top">
 
-### 💼 Brand Pages
+### 💼 Brand & Product
+- 🔮 Glass lens scene picker (Luma)
+- 🎹 Playable piano and seat map (QuietLoud)
 - 🖥️ Mock visual editor with four modes
 - 💳 Monthly / yearly pricing toggle
 - 🌌 Three.js particle hero
@@ -448,6 +514,11 @@ Dark **art-director style portfolio** with selected work, a project archive and 
 
 <table>
 <tr>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website/main/docs/screenshots/06-lens-picker.jpg" width="100%" alt="Luma. lens picker"/><br/><sub><b>Luma. lens picker</b></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant/main/docs/screenshots/01-hero.jpg" width="100%" alt="Haft's stirrable broth"/><br/><sub><b>Haft's stirrable broth</b></sub></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue/main/docs/screenshots/08-piano.jpg" width="100%" alt="QuietLoud playable piano"/><br/><sub><b>QuietLoud playable piano</b></sub></td>
+</tr>
+<tr>
 <td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website/main/docs/screenshots/06-menu.jpg" width="100%" alt="CRAVE. menu"/><br/><sub><b>CRAVE. menu</b></sub></td>
 <td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/14-Street-Pizza/main/docs/screenshots/05-order-modal.jpg" width="100%" alt="14 Street Pizza order builder"/><br/><sub><b>14 Street Pizza order builder</b></sub></td>
 <td align="center" width="33%"><img src="https://raw.githubusercontent.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop/main/docs/screenshots/03-archive.jpg" width="100%" alt="HOURE watch archive"/><br/><sub><b>HOURE watch archive</b></sub></td>
@@ -501,10 +572,11 @@ Dark **art-director style portfolio** with selected work, a project archive and 
 | 🎨 Styling | **CSS3**, **Tailwind v4**, Bootstrap 5 | All projects |
 | ⚡ Behaviour | **Vanilla JavaScript** | All projects |
 | 🎞️ Motion & 3D | **GSAP**, ScrollTrigger, **Three.js**, Lenis | Brand Tectix, Earth Wonders, Wanderframe |
+| 🔊 Browser APIs | **WebGL2**, **Web Audio** | Haft, QuietLoud |
 | 🎠 UI libraries | Swiper, ScrollReveal, MixItUp, Boxicons, Remix Icon, Animate.css | Car sites |
 | 📄 Documents | **jsPDF**, html2canvas, **SheetJS** | FeeForge, Allied Challan |
 | ⚛️ React | React, Vite, React Three Fiber, Motion | Wanderframe, Website Templates |
-| 🚀 Hosting | GitHub Pages | All 9 live demos |
+| 🚀 Hosting | GitHub Pages | All 20 live demos |
 
 <img src="docs/assets/divider.svg" width="100%"/>
 
@@ -532,8 +604,8 @@ flowchart TB
     I --> C["🚗 Car & Business"]
     I --> S["🏫 School Tools"]
     I --> T["🧩 Templates"]
-    F --> F1["🍔 CRAVE."] & F2["🍕 14 Street Pizza"] & F3["⌚ HOURE"]
-    B --> B1["🧱 Vantor"] & B2["📈 Brand Tectix"]
+    F --> F1["🍔 CRAVE."] & F2["🍕 14 Street Pizza"] & F3["⌚ HOURE"] & F4["🍲 Haft"]
+    B --> B1["🧱 Vantor"] & B2["📈 Brand Tectix"] & B3["🔮 Luma."] & B4["🎹 QuietLoud"]
     N --> N1["🏔️ Peak."] & N2["🌍 Earth Wonders"] & N3["📷 Wanderframe"]
     C --> C1["🏎️ SuperCar"] & C2["🚙 Axom"] & C3["🌑 Drive-Nova"]
     C --> C4["🔷 Cars. Showroom"] & C5["⚡ Elecar"] & C6["🔧 Autofix"]
@@ -589,10 +661,13 @@ Most projects need no install and no build: clone one and open its HTML file. **
 git clone https://github.com/Syed-Muhammad-Tayyab/CRAVE-Street-Food-Website.git
 git clone https://github.com/Syed-Muhammad-Tayyab/14-Street-Pizza.git
 git clone https://github.com/Syed-Muhammad-Tayyab/HOURE-Watch-Shop.git
+git clone https://github.com/Syed-Muhammad-Tayyab/Haft-Seven-Course-Restaurant.git
 
 # 💼 Brand & Product
 git clone https://github.com/Syed-Muhammad-Tayyab/Vantor-Website-Platform.git
 git clone https://github.com/Syed-Muhammad-Tayyab/brand-tectix-ecommerce.git
+git clone https://github.com/Syed-Muhammad-Tayyab/Luma-Glassmorphism-Website.git
+git clone https://github.com/Syed-Muhammad-Tayyab/QuietLoud-Live-Music-Venue.git
 
 # 🌍 Travel & Nature
 git clone https://github.com/Syed-Muhammad-Tayyab/Peak-Expeditions.git
@@ -637,8 +712,8 @@ npm run dev
 - [x] Real screenshots captured from every car and business site
 - [x] Login template collage and school-tool diagrams
 - [x] Food, shop, brand and travel websites added
-- [x] Live-demo links for the first 9 projects
-- [ ] Add live demos for the remaining projects
+- [x] Live previews for 20 of the 22 projects
+- [ ] Put Website Templates and Login Page Templates online
 - [ ] Add more website and login templates
 - [ ] Add a mobile screenshot set
 
@@ -703,6 +778,7 @@ Yes. Each one is a single self-contained HTML file. Copy it, change the branding
 
 <a href="https://github.com/Syed-Muhammad-Tayyab"><img src="https://img.shields.io/badge/GitHub-Syed--Muhammad--Tayyab-181717?style=for-the-badge&logo=github"/></a>
 <a href="mailto:syedmuhammadtayyab456@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://syed-m-tayyab-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white"/></a>
 <a href="https://github.com/Syed-Muhammad-Tayyab/Profile-About-Me"><img src="https://img.shields.io/badge/Start%20Here-Profile--About--Me-EC4899?style=for-the-badge"/></a>
 
 </div>
@@ -736,7 +812,7 @@ Yes. Each one is a single self-contained HTML file. Copy it, change the branding
 
 <br/><br/>
 
-<sub>⭐ If something here helped you, star the repo · © 2026 <b>Syed Muhammad Tayyab</b> · BSCS, FUUAST Islamabad</sub>
+<sub>⭐ If something here helped you, star the repo · Developed by <a href="https://syed-m-tayyab-portfolio.netlify.app/"><b>Syed Muhammad Tayyab</b></a> · © 2026</sub>
 
 <br/>
 
